@@ -1,0 +1,75 @@
+{
+  "topic": "campus",
+  "institution": "The Catholic University of America",
+  "title": "Campus, Facilities and Student Environment",
+  "overview": "The Catholic University of America is located in the Brookland neighbourhood of Northeast Washington, D.C. Its campus combines an academic environment with residential facilities, dining services, student activities and access to the wider city. The campus is served by the Brookland/CUA Red Line Metro station and features over 100 student organizations, a dedicated fitness center, and multiple dining locations including Garvey Hall and national brands like Chick-fil-A and Starbucks.",
+  "location": {
+    "neighbourhood": "Brookland",
+    "city": "Washington, D.C.",
+    "country": "United States",
+    "address": "620 Michigan Ave., NE, Washington, D.C.",
+    "transit": "Brookland/CUA Red Line Metro Station; Capital Share Bike stations on Metropolitan Branch Bike Trail [citation:7]"
+  },
+  "facilities": [
+    {
+      "name": "Edward J. Pryzbyla University Center",
+      "description": "A central student gathering place that provides spaces for student activities, dining and community events. Houses Starbucks (3rd floor), Pryz Market convenience store (1st floor), and the Center for Student Engagement. [citation:3][citation:15]"
+    },
+    {
+      "name": "Residence Halls",
+      "description": "The university provides residential accommodation options ranging from traditional style to suite and apartment accommodations across five residential neighborhoods (Centennial Village, Central, North One, North Two, and Opus). Specific halls include Millennium Halls (suite/apartment style for ~350 upperclass students), Gibbons, Seton, Caldwell, Ryan, and others. Designated female and male halls, plus Honors and Cornerstone communities. [citation:2][citation:8][citation:14]"
+    },
+    {
+      "name": "Dining Facilities",
+      "description": "Garvey Hall is the main dining hall (seats 400). Other on-campus options include Chick-fil-A, Starbucks (in Pryz), Pryz Market, and Law School Market. Monroe Street across from campus offers Busboys and Poets, Chipotle, Potbelly, &Pizza, Tropical Smoothie Cafe, and Starbucks. [citation:3]"
+    },
+    {
+      "name": "Libraries and Study Spaces",
+      "description": "The John K. Mullen Library is the main library, containing over 1.3 million books and print volumes. Students also access resources through the Washington Research Library Consortium (Georgetown, GWU, American). Four special collections exist, including the Oliveira Lima Library (Brazilian/Portuguese culture) and the American Catholic History Research Center. Departmental libraries serve specific disciplines (e.g., Peebles Greek and Latin Library, Rousseau Early Christian and Medieval Studies Library). [citation:4][citation:10]"
+    },
+    {
+      "name": "Recreation and Student Activities",
+      "description": "The Eugene I. Kane Student Health and Fitness Center (7,000 sq ft) offers cardio equipment, strength machines, group fitness classes, and personal training. Club sports, intramural sports, Esports, and Cardinal Adventures excursions are available. Equipment like cornhole and spikeball can be reserved. [citation:5][citation:11]"
+    },
+    {
+      "name": "Student Organizations",
+      "description": "Over 100 student clubs and organizations spanning academic, professional, arts/media, sports, faith, intercultural, service, and governance categories. Examples include the American Society of Mechanical Engineers, CUA Swing Dance, The Tower Student Newspaper, Rugby, Knights of Columbus, Habitat for Humanity, and the Student Government Association. [citation:12]"
+    }
+  ],
+  "student_environment": "Students can experience a residential university community while also accessing educational, cultural and professional opportunities in Washington, D.C. The campus is located in the Brookland neighborhood, adjacent to the Basilica of the National Shrine of the Immaculate Conception. With over 100 clubs and organizations, fitness and recreation programs, campus ministry, and easy Metro access to the city, students have ample opportunities for engagement, leadership development, and community involvement. [citation:7][citation:12]",
+  "official_links": [
+    {
+      "label": "University Website",
+      "url": "https://www.catholic.edu/"
+    },
+    {
+      "label": "Housing and Dining",
+      "url": "https://www.catholic.edu/student-experience/housing-dining"
+    },
+    {
+      "label": "Campus Wayfinding",
+      "url": "https://facilities.catholic.edu/cpdc/campus-wayfinding/index.html"
+    },
+    {
+      "label": "Virtual Tour & Interactive Map",
+      "url": "https://www.catholic.edu/virtual-tour"
+    },
+    {
+      "label": "Residence Halls",
+      "url": "https://housing.catholic.edu/on-campus/halls/index.html"
+    },
+    {
+      "label": "Dining Locations",
+      "url": "https://www.catholic.edu/student-experience/housing-dining/dining-places-eat"
+    },
+    {
+      "label": "Fitness and Recreation",
+      "url": "https://fitness.catholic.edu/index.html"
+    },
+    {
+      "label": "Student Groups & Activities",
+      "url": "https://www.catholic.edu/student-experience/student-groups-activities"
+    }
+  ],
+  "verification_note": "Descriptions are based on official Catholic University of America pages accessed via search results. The original Housing/Dining and Wayfinding links returned 403 errors (access blocked); alternative official pages were used to verify and expand the information. Specific facility access, services, hours, and availability should be confirmed directly through the university."
+}

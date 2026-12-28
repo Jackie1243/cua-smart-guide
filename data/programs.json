@@ -1,0 +1,190 @@
+{
+  "topic": "programs",
+  "institution": "The Catholic University of America",
+  "title": "Academic Programs, Admissions and Costs",
+  "overview": "The Catholic University of America offers undergraduate, graduate, and professional degree programs across twelve schools and colleges. Programs span engineering, arts and sciences, business, nursing, social work, theology, law, architecture, and philosophy. The university has recently launched new programs in Artificial Intelligence and Data Analytics, and continues to expand its offerings.",
+  "schools_and_colleges": [
+    {
+      "name": "School of Architecture and Allied Arts",
+      "graduate_degrees": ["Master of Architecture", "Master of Architectural Studies", "Master of City and Regional Planning", "Master of Science in Sustainable Design"]
+    },
+    {
+      "name": "College of Arts and Sciences",
+      "graduate_degrees": ["MA", "MFA", "MS", "MS in Library and Information Science", "MS in Information Technology (Health IT concentration)", "PhD"]
+    },
+    {
+      "name": "Busch School of Business",
+      "graduate_degrees": ["Master's degrees in business", "Ecclesial Administration", "Accounting"]
+    },
+    {
+      "name": "School of Canon Law",
+      "graduate_degrees": ["Licentiate in Canon Law", "Doctor of Canon Law"]
+    },
+    {
+      "name": "College of Engineering",
+      "graduate_degrees": ["Master of Biomedical Engineering", "Master of Civil Engineering", "Master of Electrical Engineering", "Master of Mechanical Engineering", "MS in Computer Science", "MS in Engineering", "Doctor of Engineering", "PhD"]
+    },
+    {
+      "name": "Columbus School of Law",
+      "graduate_degrees": ["LL.M.", "Juris Doctor"]
+    },
+    {
+      "name": "Conway School of Nursing",
+      "graduate_degrees": ["Master of Science in Nursing", "Doctor of Philosophy", "Doctor of Nursing Practice"]
+    },
+    {
+      "name": "School of Philosophy",
+      "graduate_degrees": ["MA", "PhD", "Pontifical degrees (Bachelor, Licentiate, Doctor of Philosophy)"]
+    },
+    {
+      "name": "Metropolitan School of Professional Studies",
+      "graduate_degrees": ["MA in Human Resource Management", "MS in Management"]
+    },
+    {
+      "name": "National Catholic School of Social Service",
+      "graduate_degrees": ["Master of Social Work", "PhD"]
+    },
+    {
+      "name": "School of Theology and Religious Studies",
+      "graduate_degrees": ["MA", "Master of Divinity", "Master of Religious Education", "Doctor of Ministry", "PhD", "Pontifical degrees (Bachelor, Licentiate, Doctor of Sacred Theology)"]
+    }
+  ],
+  "featured_programs": [
+    {
+      "name": "Artificial Intelligence (BS and MS)",
+      "school": "College of Engineering, Physics, and Computing",
+      "details": {
+        "bs_credits": "126 credit hours",
+        "ms_credits": "30 credit hours",
+        "ms_duration": "3 to 5 semesters (full-time or part-time)",
+        "specializations": ["AI in healthcare", "Robotics", "Ethical AI design", "Large language models", "Natural language processing"],
+        "launch": "Accepting applications for Fall 2025"
+      },
+      "curriculum": {
+        "requirements": [
+          "The 30-credit MS includes four core courses covering AI ethics, machine learning, deep learning, and natural language processing.",
+          "Students choose electives and can follow a coursework-only, capstone, or thesis path."
+        ]
+      },
+      "official_links": [
+        {"label": "CUA Artificial Intelligence MS curriculum", "url": "https://engineering.catholic.edu/programs-admission/graduate-programs/artificial-intelligence-ms"},
+        {"label": "CUA tuition and fees", "url": "https://www.catholic.edu/admission-aid/tuition-fees"}
+      ]
+    },
+    {
+      "name": "Data Analytics (MS)",
+      "school": "College of Engineering",
+      "details": "Interdisciplinary curriculum designed with guidance from Booz Allen Hamilton. Equips students with skills in data analysis, statistical modeling, and data-driven decision-making."
+    },
+    {
+      "name": "Applied Space Weather Research (MS)",
+      "school": "College of Engineering",
+      "details": "Educates scientists and engineers to address hazards to technological systems susceptible to space weather."
+    },
+    {
+      "name": "Elementary Education (BA)",
+      "school": "College of Arts and Sciences",
+      "details": "Fully revised and reopened effective Spring 2026. New faculty, strengthened leadership, and introduction of Kappa Delta Pi honor society chapter."
+    }
+  ],
+  "admissions": {
+    "graduate": {
+      "mathematics_ms": {
+        "application_fee": "None required",
+        "required_documents": ["Online application", "Official transcripts", "English proficiency test scores (international students only)"],
+        "recommended_documents": ["Resume or CV", "One letter of recommendation", "Professional goal statement"],
+        "deadlines": {
+          "fall": {"international": "July 1", "domestic": "August 15"},
+          "spring": {"international": "November 1", "domestic": "December 15"},
+          "summer": "April 1"
+        }
+      },
+      "theology_phd": {
+        "deadline": "January 1",
+        "funding": "All admitted PhD students receive full-tuition scholarship and $25,000 annual stipend for five years",
+        "application_fee": "$60"
+      },
+      "theology_dmin": {
+        "deadline": "December 1"
+      },
+      "theology_other_programs": {
+        "deadlines": {
+          "fall": {"international": "July 1", "domestic": "August 1"},
+          "spring": {"international": "November 1", "domestic": "November 15"}
+        }
+      }
+    },
+    "transfer_undergraduate": {
+      "deadlines": {"fall": "July 15", "spring": "November 15"},
+      "minimum_credits": "12 credit hours at accredited institution",
+      "maximum_transfer_credits": "60",
+      "required_credentials": ["Common Application for Transfer", "Essay", "Official high school transcript", "Official transcripts from all postsecondary institutions", "College Official's Report or letter of good standing", "Letter of recommendation", "TOEFL/IELTS (if applicable)", "Portfolio (Architecture only)", "Audition (BFA Acting and Music only)"]
+    }
+  },
+  "costs": {
+    "undergraduate_2026_2027": {
+      "tuition_base": "$60,500",
+      "tuition_engineering_architecture": "$61,240",
+      "fees": "$1,776",
+      "housing_allowance": "$12,160",
+      "food_allowance": "$8,780",
+      "books_supplies": "$1,286",
+      "transportation": "$1,068",
+      "personal": "$2,634",
+      "estimated_loan_fees": "$1,284",
+      "total_estimated_cost": "$89,488",
+      "note": "Does not include mandatory Student Health Insurance"
+    },
+    "graduate_tuition_per_credit_hour": {
+      "school_of_professional_studies": "$1,235",
+      "ms_management": "$1,220",
+      "national_catholic_school_of_social_service": "$1,225",
+      "school_of_theology_MA_PhD": "$1,215 (capped at 15 credits)",
+      "school_of_theology_DMin": "$1,000",
+      "school_of_theology_catechesis_MCAT": "$800",
+      "school_of_theology_evangelization_culture_MA": "$600"
+    },
+    "mandatory_fees_graduate": {
+      "graduate_student_association": "$50 (full-time and part-time)",
+      "university_services_fee": "$625 (full-time), $375 (part-time)",
+      "u_pass_fee": "$125 (full-time only)"
+    },
+    "student_health_insurance": {
+      "annual_premium_plan": "$5,120",
+      "annual_basic_plan": "$3,244",
+      "note": "Required for domestic students enrolled in 12+ credits and all international students unless waiver completed"
+    }
+  },
+  "academic_calendar": {
+    "fall_2026": {
+      "semester_dates": "August 31 – December 19, 2026",
+      "orientation_begins": "August 27, 2026",
+      "classes_begin": "August 31, 2026",
+      "last_day_to_add_drop": "September 11, 2026",
+      "midterm": "October 16, 2026",
+      "thanksgiving_recess": "November 25–30, 2026",
+      "last_day_of_classes": "December 14, 2026",
+      "final_exams": "December 15–19, 2026"
+    },
+    "spring_2027": {
+      "semester_dates": "January 11 – May 8, 2027",
+      "classes_begin": "January 11, 2027",
+      "spring_recess": "March 8–15, 2027",
+      "easter_recess": "March 25–30, 2027",
+      "last_day_of_classes": "May 1, 2027",
+      "final_exams": "May 4–8, 2027",
+      "commencement": "May 15, 2027"
+    },
+    "intake_terms": ["Fall (August)", "Spring (January)", "Summer Sessions"]
+  },
+  "official_links": [
+    {"label": "Graduate Studies Overview", "url": "https://graduate-studies.catholic.edu/about-us/general-info.html"},
+    {"label": "Engineering Graduate Programs", "url": "https://engineering.catholic.edu/programs-admission/graduate-programs"},
+    {"label": "Undergraduate Costs", "url": "https://financial-aid.catholic.edu/costs/undergraduate-costs.html"},
+    {"label": "Graduate Tuition and Fees", "url": "https://catholic.smartcatalogiq.com/en/2026-2027/graduate-announcements/campus-overview/tuition-and-fees"},
+    {"label": "Fall 2026 Academic Calendar", "url": "https://enrollment-services.catholic.edu/academic-calendar/academic-calendar-fall-2026.pdf"},
+    {"label": "Spring 2027 Academic Calendar", "url": "https://enrollment-services.catholic.edu/academic-calendar/academic-calendar-spring-2027.pdf"},
+    {"label": "AI Programs Announcement", "url": "https://www.catholic.edu/all-stories/where-technology-meets-purpose-catholic-university-launches-ai-programs"}
+  ],
+  "verification_note": "Graduate tuition varies by program and academic year. Confirm current rates and program-specific fees with CUA."
+}

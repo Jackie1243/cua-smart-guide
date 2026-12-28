@@ -1,0 +1,170 @@
+{
+  "dataset": "CLINC150 full",
+  "dataset_sha256": "36923c3705a59e08fe9c3883d8bc2dd966ef93e22cb78ac41171782a698d56e0",
+  "split_counts": {
+    "train": 15000,
+    "val": 3000,
+    "test": 4500,
+    "oos_train": 100,
+    "oos_val": 100,
+    "oos_test": 1000
+  },
+  "in_scope_intents": 150,
+  "feature_count": 5000,
+  "normalized_text_overlap": {
+    "train_val": 3,
+    "train_test": 2,
+    "val_test": 0
+  },
+  "software": {
+    "python": "3.12.14",
+    "sklearn": "1.8.0",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "pandas": "2.2.3"
+  },
+  "models": [
+    {
+      "model": "Multinomial Naive Bayes",
+      "selected_parameters": {
+        "alpha": 0.1
+      },
+      "train_seconds": 0.12920015600002444,
+      "validation_accuracy": 0.871,
+      "validation_macro_f1": 0.8696663151314523,
+      "test_accuracy": 0.8775555555555555,
+      "test_macro_precision": 0.8820302764795597,
+      "test_macro_recall": 0.8775555555555556,
+      "test_macro_f1": 0.8757797174588472,
+      "rejection_threshold": 0.33760192781661885,
+      "validation_rejection_balanced_accuracy": 0.8506666666666667,
+      "oos_recall": 0.803,
+      "in_scope_retention": 0.8684444444444445,
+      "in_scope_correct_and_accepted": 0.8146666666666667,
+      "median_prediction_ms": 0.7265604999702191,
+      "top_confusions": [
+        {
+          "actual": "rewards_balance",
+          "predicted": "redeem_rewards",
+          "count": 8
+        },
+        {
+          "actual": "restaurant_suggestion",
+          "predicted": "meal_suggestion",
+          "count": 7
+        },
+        {
+          "actual": "calendar",
+          "predicted": "calendar_update",
+          "count": 7
+        },
+        {
+          "actual": "greeting",
+          "predicted": "how_old_are_you",
+          "count": 7
+        },
+        {
+          "actual": "redeem_rewards",
+          "predicted": "rewards_balance",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "model": "Logistic Regression",
+      "selected_parameters": {
+        "C": 10.0,
+        "max_iter": 1000
+      },
+      "train_seconds": 5.3047595630000615,
+      "validation_accuracy": 0.8986666666666666,
+      "validation_macro_f1": 0.8988286035314055,
+      "test_accuracy": 0.9064444444444445,
+      "test_macro_precision": 0.9100713499747474,
+      "test_macro_recall": 0.9064444444444446,
+      "test_macro_f1": 0.9055657555740603,
+      "rejection_threshold": 0.4524062831448096,
+      "validation_rejection_balanced_accuracy": 0.8514999999999999,
+      "oos_recall": 0.875,
+      "in_scope_retention": 0.8524444444444444,
+      "in_scope_correct_and_accepted": 0.8233333333333334,
+      "median_prediction_ms": 0.6073404999824561,
+      "top_confusions": [
+        {
+          "actual": "calendar",
+          "predicted": "calendar_update",
+          "count": 8
+        },
+        {
+          "actual": "redeem_rewards",
+          "predicted": "rewards_balance",
+          "count": 6
+        },
+        {
+          "actual": "pto_request",
+          "predicted": "pto_request_status",
+          "count": 5
+        },
+        {
+          "actual": "replacement_card_duration",
+          "predicted": "new_card",
+          "count": 5
+        },
+        {
+          "actual": "pin_change",
+          "predicted": "change_ai_name",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "model": "Random Forest",
+      "selected_parameters": {
+        "n_estimators": 150,
+        "max_features": "sqrt",
+        "random_state": 42,
+        "n_jobs": 4
+      },
+      "train_seconds": 8.073262229000193,
+      "validation_accuracy": 0.8603333333333333,
+      "validation_macro_f1": 0.8597942827199362,
+      "test_accuracy": 0.8675555555555555,
+      "test_macro_precision": 0.8741672265690538,
+      "test_macro_recall": 0.8675555555555555,
+      "test_macro_f1": 0.8666404985000562,
+      "rejection_threshold": 0.4533333333333333,
+      "validation_rejection_balanced_accuracy": 0.824,
+      "oos_recall": 0.894,
+      "in_scope_retention": 0.76,
+      "in_scope_correct_and_accepted": 0.7286666666666667,
+      "median_prediction_ms": 35.06020100007845,
+      "top_confusions": [
+        {
+          "actual": "redeem_rewards",
+          "predicted": "rewards_balance",
+          "count": 11
+        },
+        {
+          "actual": "todo_list",
+          "predicted": "todo_list_update",
+          "count": 9
+        },
+        {
+          "actual": "account_blocked",
+          "predicted": "freeze_account",
+          "count": 8
+        },
+        {
+          "actual": "calendar",
+          "predicted": "calendar_update",
+          "count": 7
+        },
+        {
+          "actual": "gas_type",
+          "predicted": "gas",
+          "count": 7
+        }
+      ]
+    }
+  ]
+}
